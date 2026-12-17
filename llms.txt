@@ -1,0 +1,18 @@
+# Dyba.si
+
+> Dyba.si names a design problem of the superintelligence era: dynamic business architecture. DYBA reads as Dynamic Business Architecture; the .si completes it as Superintelligence. The site is a conceptual reference and a strategic domain asset owned and developed by Sohadot. It is not an operating platform or product.
+
+## Concept
+
+- Thesis: capabilities outlast the way they are performed; decision rights become the scarce design object; adaptation must be designed, not improvised.
+- Reference architecture, six layers: Strategy (intent and guardrails), Capabilities (capability map), Decision rights (decision rights register), Operating model (adaptive operating model), Intelligence integration (integration boundaries), Assurance (evidence and review).
+- Scope: the enterprise around intelligent systems, not routing tasks between agents.
+- The page's workbench is a deterministic illustration with three views (capability map, decision rights, operating loop) and four scenarios. It does not analyse any real enterprise.
+
+## Pages
+
+- [Dyba.si](https://dyba.si/): thesis, reference architecture, workbench, ownership possibilities, working vocabulary, acquisition.
+
+## Acquisition
+
+- Dyba.si is available for strategic acquisition. Contact: agent@sohadot.com. Presented by Sohadot (https://sohadot.com/).

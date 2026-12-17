@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dyba.si/sitemap.xml
